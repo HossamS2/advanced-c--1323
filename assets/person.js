@@ -8,7 +8,7 @@ window.PERSON = {
   "a2": "#f9a8d4",
   "a3": "#fbcfe8",
   "badge": "Nada Nasser",
-  "hello": "<bdi><b>Nada</b></bdi>، التحدي ده معمول مخصوص ليكي، وكل سؤال فيه بيعلّمك حاجة.",
+  "hello": "<bdi><b>Nada</b></bdi>،",
   "reportHello": "<b>Nada</b>، ده تقريرك",
   "surprise": "مفاجأة يا <b>Nada</b>: مفيش حد بيبقى جاهز ١٠٠٪، الفرق إن ناس بتراجع وناس بتأجل — إنتِ اخترتي تراجعي.",
   "lines": {
@@ -21,5 +21,4 @@ window.PERSON = {
   },
   "photo": "assets/photo.jpg",
   "photoCaption": "Nada Nasser · Advanced C",
-  "photoLine": "يا Nada، المكان ده معمول عشانك — ١٠ أسئلة كل يوم وهتلاقي نفسك جاهزة."
 };
